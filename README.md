@@ -17,6 +17,8 @@ The system supports PDF, Markdown, and HTML documents and uses semantic search w
 - Evaluation metrics
 - FastAPI REST API
 
+- 
+
 ---
 ## Tech Stack
 
